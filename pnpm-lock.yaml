@@ -21,8 +21,8 @@ importers:
         specifier: ^0.30.6
         version: 0.30.6
       hono:
-        specifier: 4.5.0
-        version: 4.5.0
+        specifier: 4.10.2
+        version: 4.10.2
       lint-staged:
         specifier: ^15.1.0
         version: 15.2.0
@@ -106,8 +106,8 @@ importers:
   examples/feature-accounts:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../packages/core
@@ -131,8 +131,8 @@ importers:
   examples/feature-api-functions:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../packages/core
@@ -156,8 +156,8 @@ importers:
   examples/feature-blocks:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../packages/core
@@ -181,8 +181,8 @@ importers:
   examples/feature-call-traces:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../packages/core
@@ -209,8 +209,8 @@ importers:
         specifier: ^0.10.2
         version: 0.10.3(typescript@5.3.3)(zod@3.23.8)
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../packages/core
@@ -234,8 +234,8 @@ importers:
   examples/feature-filter:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../packages/core
@@ -259,8 +259,8 @@ importers:
   examples/feature-multichain:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../packages/core
@@ -284,8 +284,8 @@ importers:
   examples/feature-proxy:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../packages/core
@@ -309,8 +309,8 @@ importers:
   examples/feature-read-contract:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../packages/core
@@ -334,8 +334,8 @@ importers:
   examples/project-friendtech:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../packages/core
@@ -359,8 +359,8 @@ importers:
   examples/project-uniswap-v3-flash:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../packages/core
@@ -384,8 +384,8 @@ importers:
   examples/reference-erc1155:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../packages/core
@@ -412,8 +412,8 @@ importers:
         specifier: 0.22.8
         version: 0.22.8
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../packages/core
@@ -437,8 +437,8 @@ importers:
   examples/reference-erc4626:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../packages/core
@@ -462,8 +462,8 @@ importers:
   examples/reference-erc721:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../packages/core
@@ -502,8 +502,8 @@ importers:
   examples/with-client/ponder:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../../packages/core
@@ -534,13 +534,13 @@ importers:
     dependencies:
       forge-std:
         specifier: github:foundry-rs/forge-std
-        version: https://codeload.github.com/foundry-rs/forge-std/tar.gz/6bce1540c7a5d1c40eec032a1ae16f0e01f82b92
+        version: git+https://git@github.com:foundry-rs/forge-std.git#a6d71da563bbb8d6eef8fbec3a16c61c603d2764
 
   examples/with-foundry/ponder:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../../packages/core
@@ -624,8 +624,8 @@ importers:
   examples/with-nextjs/ponder:
     dependencies:
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../../packages/core
@@ -673,8 +673,8 @@ importers:
         specifier: 0.41.0
         version: 0.41.0(@electric-sql/pglite@0.2.13)(@opentelemetry/api@1.7.0)(@types/pg@8.10.9)(bun-types@1.2.14)(gel@2.0.2)(kysely@0.26.3)(pg@8.11.3)
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       pg:
         specifier: ^8.11.3
         version: 8.11.3
@@ -713,13 +713,13 @@ importers:
     dependencies:
       '@hono/trpc-server':
         specifier: ^0.3.2
-        version: 0.3.2(@trpc/server@10.45.2)(hono@4.5.0)
+        version: 0.3.2(@trpc/server@10.45.2)(hono@4.10.2)
       '@trpc/server':
         specifier: ^10.45.2
         version: 10.45.2
       hono:
-        specifier: ^4.5.0
-        version: 4.5.0
+        specifier: ^4.10.2
+        version: 4.10.2
       ponder:
         specifier: workspace:*
         version: link:../../../packages/core
@@ -814,7 +814,7 @@ importers:
         version: 2.4.0
       '@hono/node-server':
         specifier: 1.13.3
-        version: 1.13.3(hono@4.7.9)
+        version: 1.13.3(hono@4.10.2)
       '@ponder/utils':
         specifier: workspace:*
         version: link:../utils
@@ -5357,9 +5357,9 @@ packages:
     resolution: {integrity: sha512-TMKDUnIte6bfb5nWv7V/caI169OHgvwjb7V4WkeUvbQQdjr5rWKqHFiKWb/fcOwB+CzBT+qbWjvj+DVwRskpIg==}
     engines: {node: '>=14'}
 
-  forge-std@https://codeload.github.com/foundry-rs/forge-std/tar.gz/6bce1540c7a5d1c40eec032a1ae16f0e01f82b92:
-    resolution: {tarball: https://codeload.github.com/foundry-rs/forge-std/tar.gz/6bce1540c7a5d1c40eec032a1ae16f0e01f82b92}
-    version: 1.10.0
+  forge-std@git+https://git@github.com:foundry-rs/forge-std.git#a6d71da563bbb8d6eef8fbec3a16c61c603d2764:
+    resolution: {commit: a6d71da563bbb8d6eef8fbec3a16c61c603d2764, repo: git@github.com:foundry-rs/forge-std.git, type: git}
+    version: 1.11.0
 
   format@0.2.2:
     resolution: {integrity: sha512-wzsgA6WOq+09wrU1tsJ09udeR/YZRaeArL9e1wPbFg3GG2yDnC2ldKpxs4xunpFF9DgqCqOIra3bc1HWrJ37Ww==}
@@ -5600,9 +5600,9 @@ packages:
     resolution: {integrity: sha512-Ox1pJVrDCyGHMG9CFg1tmrRUMRPRsAWYc/PinY0XzJU4K7y7vjNoLKIQ7BR5UJMCxNN8EM1MNDmHWA/B3aZUuw==}
     engines: {node: '>=6'}
 
-  hono@4.5.0:
-    resolution: {integrity: sha512-ZbezypZfn4odyApjCCv+Fw5OgweBqRLA/EsMyc4FUknFvBJcBIKhHy4sqmD1rWpBc/3wUlaQ6tqOPjk36R1ckg==}
-    engines: {node: '>=16.0.0'}
+  hono@4.10.2:
+    resolution: {integrity: sha512-p6fyzl+mQo6uhESLxbF5WlBOAJMDh36PljwlKtP5V1v09NxlqGru3ShK+4wKhSuhuYf8qxMmrivHOa/M7q0sMg==}
+    engines: {node: '>=16.9.0'}
 
   hono@4.7.9:
     resolution: {integrity: sha512-/EsCoR5h7N4yu01TDu9GMCCJa6ZLk5ZJIWFFGNawAXmd1Tp53+Wir4xm0D2X19bbykWUlzQG0+BvPAji6p9E8Q==}
@@ -7507,6 +7507,7 @@ packages:
   source-map@0.8.0-beta.0:
     resolution: {integrity: sha512-2ymg6oRBpebeZi9UUNsgQ89bhx01TcTkmNTGnNO88imTmbSgy4nfujrgVEFKWpMTEGA11EDkTt7mqObTPdigIA==}
     engines: {node: '>= 8'}
+    deprecated: The work that was done in this beta branch won't be included in future versions
 
   space-separated-tokens@2.0.2:
     resolution: {integrity: sha512-PEGlAwrG8yXGXRjW32fGbg66JAlOAwbObuqVoJpv/mRgoWDQfgH1wDPvtzWyUSNAXBGSk8h755YDbbcEy3SH2Q==}
@@ -9246,18 +9247,18 @@ snapshots:
       '@repeaterjs/repeater': 3.0.6
       tslib: 2.6.2
 
-  '@hono/node-server@1.13.3(hono@4.7.9)':
+  '@hono/node-server@1.13.3(hono@4.10.2)':
     dependencies:
-      hono: 4.7.9
+      hono: 4.10.2
 
   '@hono/node-server@1.14.1(hono@4.7.9)':
     dependencies:
       hono: 4.7.9
 
-  '@hono/trpc-server@0.3.2(@trpc/server@10.45.2)(hono@4.5.0)':
+  '@hono/trpc-server@0.3.2(@trpc/server@10.45.2)(hono@4.10.2)':
     dependencies:
       '@trpc/server': 10.45.2
-      hono: 4.5.0
+      hono: 4.10.2
 
   '@humanwhocodes/config-array@0.11.13':
     dependencies:
@@ -12801,7 +12802,7 @@ snapshots:
       cross-spawn: 7.0.6
       signal-exit: 4.1.0
 
-  forge-std@https://codeload.github.com/foundry-rs/forge-std/tar.gz/6bce1540c7a5d1c40eec032a1ae16f0e01f82b92: {}
+  forge-std@git+https://git@github.com:foundry-rs/forge-std.git#a6d71da563bbb8d6eef8fbec3a16c61c603d2764: {}
 
   format@0.2.2: {}
 
@@ -13137,7 +13138,7 @@ snapshots:
 
   hex-rgb@4.3.0: {}
 
-  hono@4.5.0: {}
+  hono@4.10.2: {}
 
   hono@4.7.9: {}
 
